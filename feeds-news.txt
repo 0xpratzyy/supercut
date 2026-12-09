@@ -1,0 +1,20 @@
+# World-news feeds (politics, conflict, crime). Only for sentences that are about the news; pass with --feeds feeds-news.txt --allow-sensitive.
+https://feeds.bbci.co.uk/news/rss.xml
+https://feeds.bbci.co.uk/news/world/rss.xml
+https://feeds.bbci.co.uk/news/business/rss.xml
+https://www.theguardian.com/world/rss
+https://www.theguardian.com/business/rss
+https://www.theguardian.com/us-news/rss
+https://feeds.npr.org/1001/rss.xml
+https://www.aljazeera.com/xml/rss/all.xml
+https://www.vox.com/rss/index.xml
+https://slate.com/feeds/all.rss
+https://www.newyorker.com/feed/everything
+https://www.theatlantic.com/feed/all/
+https://www.rollingstone.com/feed/
+https://www.espn.com/espn/rss/news
+https://www.cnbc.com/id/100003114/device/rss/rss.html
+https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml
+https://feeds.washingtonpost.com/rss/world
+https://www.independent.co.uk/news/rss
+https://www.economist.com/the-world-this-week/rss.xml

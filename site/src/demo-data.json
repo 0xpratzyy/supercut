@@ -1,0 +1,39 @@
+{
+ "clips": [
+  {
+   "n": 0,
+   "label": "TED \u00b7 Apr 2025",
+   "channel": "TED",
+   "role": "setup",
+   "dur": 11.6
+  },
+  {
+   "n": 1,
+   "label": "Sources Podcast \u00b7 Sep 2026",
+   "channel": "Sources Podcast",
+   "role": "escalation",
+   "dur": 7.2
+  },
+  {
+   "n": 2,
+   "label": "Salesforce \u00b7 Sep 2026",
+   "channel": "Salesforce",
+   "role": "escalation",
+   "dur": 6.6
+  },
+  {
+   "n": 3,
+   "label": "Fortune Magazine \u00b7 Sep 2026",
+   "channel": "Fortune Magazine",
+   "role": "stakes",
+   "dur": 10.4
+  },
+  {
+   "n": 4,
+   "label": "Stanford Graduate School of Business \u00b7 Oct 2026",
+   "channel": "Stanford Graduate School of Business",
+   "role": "closing",
+   "dur": 10.4
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "tol_px": 2.0,
+ "min_contrast": 0.3,
+ "cap": 190,
+ "shots": [
+  {
+   "word": "Every",
+   "host": "theverge.com",
+   "dx": 0.019607871770858765,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.019607871770858765,
+   "contrast": 0.925,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "launch",
+   "host": "spacex.com",
+   "dx": 0.28823527693748474,
+   "dbase": -0.003921568393707275,
+   "dcap": -0.18823528289794922,
+   "worst_px": 0.28823527693748474,
+   "contrast": 0.706,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "film",
+   "host": "en.wikipedia.org",
+   "dx": 0.02549019455909729,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.02549019455909729,
+   "contrast": 0.925,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "taken",
+   "host": "pcgamer.com",
+   "dx": -0.11176469922065735,
+   "dbase": -0.24705880880355835,
+   "dcap": -0.4313725233078003,
+   "worst_px": 0.4313725233078003,
+   "contrast": 0.729,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "apart",
+   "host": "nonzero.org",
+   "dx": -0.04901960492134094,
+   "dbase": 0.0,
+   "dcap": -0.18431371450424194,
+   "worst_px": 0.18431371450424194,
+   "contrast": 0.784,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "cut",
+   "host": "digiday.com",
+   "dx": -0.04509803652763367,
+   "dbase": -0.24705880880355835,
+   "dcap": -0.24705880880355835,
+   "worst_px": 0.24705880880355835,
+   "contrast": 1.0,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "by",
+   "host": "arstechnica.com",
+   "dx": 0.011764705181121826,
+   "dbase": -0.18431371450424194,
+   "dcap": -0.18431371450424194,
+   "worst_px": 0.18431371450424194,
+   "contrast": 0.776,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "cut",
+   "host": "tomshardware.com",
+   "dx": -0.10196080803871155,
+   "dbase": -0.24705880880355835,
+   "dcap": -0.4941176176071167,
+   "worst_px": 0.4941176176071167,
+   "contrast": 0.8,
+   "pass": true,
+   "host_repeats": false
+  }
+ ]
+}

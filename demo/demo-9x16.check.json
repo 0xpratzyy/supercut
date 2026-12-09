@@ -1,0 +1,95 @@
+{
+ "tol_px": 2.0,
+ "min_contrast": 0.3,
+ "cap": 170,
+ "shots": [
+  {
+   "word": "Every",
+   "host": "theverge.com",
+   "dx": 0.00196075439453125,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.00196075439453125,
+   "contrast": 0.925,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "launch",
+   "host": "spacex.com",
+   "dx": -0.021568655967712402,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.021568655967712402,
+   "contrast": 0.706,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "film",
+   "host": "en.wikipedia.org",
+   "dx": 0.0,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.0,
+   "contrast": 0.925,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "taken",
+   "host": "pcgamer.com",
+   "dx": -0.01764705777168274,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.01764705777168274,
+   "contrast": 0.729,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "apart",
+   "host": "nonzero.org",
+   "dx": 0.09019610285758972,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.09019610285758972,
+   "contrast": 0.784,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "cut",
+   "host": "digiday.com",
+   "dx": -0.0019608139991760254,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.0019608139991760254,
+   "contrast": 1.0,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "by",
+   "host": "arstechnica.com",
+   "dx": 0.0,
+   "dbase": -0.18431371450424194,
+   "dcap": -0.4313725233078003,
+   "worst_px": 0.4313725233078003,
+   "contrast": 0.776,
+   "pass": true,
+   "host_repeats": false
+  },
+  {
+   "word": "cut",
+   "host": "tomshardware.com",
+   "dx": -0.24117645621299744,
+   "dbase": 0.0,
+   "dcap": 0.0,
+   "worst_px": 0.24117645621299744,
+   "contrast": 0.8,
+   "pass": true,
+   "host_repeats": false
+  }
+ ]
+}
