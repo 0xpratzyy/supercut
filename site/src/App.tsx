@@ -1165,8 +1165,8 @@ export function App() {
       <div className="rbf">
         <a href={refsUrl('/pricing').replace('from=supercut', 'from=supercut-offer') + '&cycle=yearly'} target="_blank" rel="noopener" onClick={() => ctaClick('header', 'offer_bar', {offer: 'first_year_50'})}>
           <span className="rbf-pitch">
-            <span className="rbf-long">Like this? Refs has <b className="rbf-num">6,000+</b> launch films taken apart shot by shot.</span>
-            <span className="rbf-short"><b className="rbf-num">6,000+</b> launch films, shot by shot</span>
+            <span className="rbf-long">Like this? Refs has <b className="rbf-num">12,000+</b> films taken apart shot by shot.</span>
+            <span className="rbf-short"><b className="rbf-num">12,000+</b> films, shot by shot</span>
           </span>
           <span className="rbf-go">Get Refs at 50% off</span>
         </a>
@@ -1558,11 +1558,11 @@ export function App() {
               <span>Refs has the whole film.</span>
             </h2>
             <p className="up-sub">
-              6,000+ launch videos taken apart shot by shot: timing, cuts, palette, type, motion and sound, each with a written blueprint. Plug it into Claude and it plans your launch film from real references.
+              12,000+ launch videos, demos, explainers and UGC ads taken apart shot by shot: timing, cuts, palette, type, motion and sound, each with a written blueprint. Plug it into Claude and it plans your video from real references.
             </p>
 
             <ul className="up-facts">
-              <li><b>6,000+</b><span>launch films, measured</span></li>
+              <li><b>12,000+</b><span>films, measured</span></li>
               <li><b>15</b><span>plates per film</span></li>
               <li><b>MCP</b><span>for Claude Code, Codex, Cursor</span></li>
             </ul>
